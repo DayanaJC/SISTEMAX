@@ -1,0 +1,26 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Tema claro -->
+    <style name="Theme.MIAPPSISTEMAX" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">@color/sist_blue</item>
+        <item name="colorPrimaryVariant">@color/sist_blue_light</item>
+        <item name="colorOnPrimary">@color/sist_white</item>
+
+        <!-- Texto oscuro sobre fondo claro -->
+        <item name="android:textColorPrimary">@color/sist_text_dark</item>
+        <item name="android:colorBackground">@color/sist_white</item>
+
+        <!-- Secundarios -->
+        <item name="colorSecondary">@color/accent</item>
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+    </style>
+
+    <style name="Theme.MIAPPSISTEMAX.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <style name="Theme.MIAPPSISTEMAX.AppBarOverlay" parent="ThemeOverlay.AppCompat.Dark.ActionBar" />
+    <style name="Theme.MIAPPSISTEMAX.PopupOverlay" parent="ThemeOverlay.AppCompat.Light" />
+
+</resources>

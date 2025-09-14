@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center_horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/textWelcome"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Bienvenido a SISTEMAX"
+        android:textSize="20sp"
+        android:layout_marginBottom="16dp"/>
+
+    <EditText
+        android:id="@+id/editTextName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Ingrese su nombre"/>
+
+    <Button
+        android:id="@+id/btnShowToast"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Mostrar saludo"
+        android:layout_marginTop="12dp"/>
+
+    <Button
+        android:id="@+id/btnGoSecond"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ir a segunda pantalla"
+        android:layout_marginTop="8dp"/>
+    <TextView
+        android:id="@+id/tvTituloRendimiento"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Rendimiento del trabajador"
+        android:textStyle="bold"
+        android:textSize="20sp"
+        android:layout_marginBottom="12dp"
+        android:textColor="?attr/colorOnBackground"/>
+
+    <ProgressBar
+        android:id="@+id/progressBar"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="20dp"
+        android:progress="70"
+        android:progressTint="@color/bluePrimary"
+        android:backgroundTint="@color/grayLight"/>
+
+
+    <Button
+        android:id="@+id/btnToggleProgress"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Mostrar/Ocultar gráfico"
+        android:layout_marginTop="12dp"/>
+
+</LinearLayout>

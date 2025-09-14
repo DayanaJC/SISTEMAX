@@ -1,0 +1,31 @@
+<resources>
+    <color name="sist_white">#FFFFFF</color>
+    <color name="sist_blue">#0D47A1</color>        <!-- azul principal -->
+    <color name="sist_blue_light">#1976D2</color>  <!-- variante -->
+    <color name="sist_gray">#ECEFF1</color>        <!-- fondo claro -->
+    <color name="sist_text_dark">#212121</color>
+    <color name="sist_text_light">#FFFFFF</color>
+    <color name="accent">#0288D1</color>
+    <!-- compat -->
+    <color name="purple_200">#BB86FC</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="black">#000000</color>
+    <color name="sist_light_blue">#E3F2FD</color>
+
+    <color name="primary">#1565C0</color> <!-- Azul -->
+    <color name="secondary">#757575</color> <!-- Gris -->
+    <color name="white">#FFFFFF</color>
+
+    <color name="bluePrimary">#1565C0</color>
+    <color name="blueDark">#0D47A1</color>
+    <color name="grayLight">#F5F5F5</color>
+    <color name="grayDark">#424242</color>
+    <color name="contrastOrange">#FF7043</color>
+
+
+        <!-- Text colors -->
+    <color name="textDark">#212121</color>
+    <color name="textLight">#FAFAFA</color>
+
+
+</resources>

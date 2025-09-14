@@ -1,0 +1,22 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- Botón para cambiar tema -->
+    <item
+        android:id="@+id/action_theme"
+        android:title="Cambiar tema"
+        app:showAsAction="never" />
+
+    <!-- Botón de ayuda  -->
+    <item
+        android:id="@+id/action_help"
+        android:title="Ayuda"
+        app:showAsAction="never"/>
+
+    <!-- Botón de cerrar sesión  -->
+    <item
+        android:id="@+id/action_logout"
+        android:title="Cerrar sesión"
+        app:showAsAction="never"/>
+
+</menu>
